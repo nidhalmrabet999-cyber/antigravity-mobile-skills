@@ -1,0 +1,5 @@
+{
+  "install": [
+    "uv tool install graphifyy || pipx install graphifyy || pip install graphifyy"
+  ]
+}
